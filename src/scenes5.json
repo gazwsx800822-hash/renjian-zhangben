@@ -1,0 +1,115 @@
+{
+ "fps": 30,
+ "totalSeconds": 46.3,
+ "totalFrames": 1389,
+ "scenes": [
+  {
+   "id": 1,
+   "audio": "voice5/line1.mp3",
+   "voiceSeconds": 2.532,
+   "voiceFrames": 76,
+   "voiceOffset": 6,
+   "tailFrames": 35,
+   "seconds": 3.9,
+   "start": 0.0,
+   "startFrame": 0,
+   "durationFrames": 117
+  },
+  {
+   "id": 2,
+   "audio": "voice5/line2.mp3",
+   "voiceSeconds": 5.108,
+   "voiceFrames": 153,
+   "voiceOffset": -5,
+   "tailFrames": 17,
+   "seconds": 5.5,
+   "start": 3.9,
+   "startFrame": 117,
+   "durationFrames": 165
+  },
+  {
+   "id": 3,
+   "audio": "voice5/line3.mp3",
+   "voiceSeconds": 4.32,
+   "voiceFrames": 130,
+   "voiceOffset": -5,
+   "tailFrames": 35,
+   "seconds": 5.333,
+   "start": 9.4,
+   "startFrame": 282,
+   "durationFrames": 160
+  },
+  {
+   "id": 4,
+   "audio": "voice5/line4.mp3",
+   "voiceSeconds": 3.92,
+   "voiceFrames": 118,
+   "voiceOffset": -5,
+   "tailFrames": 35,
+   "seconds": 4.933,
+   "start": 14.733,
+   "startFrame": 442,
+   "durationFrames": 148
+  },
+  {
+   "id": 5,
+   "audio": "voice5/line5.mp3",
+   "voiceSeconds": 7.482,
+   "voiceFrames": 224,
+   "voiceOffset": -5,
+   "tailFrames": 35,
+   "seconds": 8.467,
+   "start": 19.667,
+   "startFrame": 590,
+   "durationFrames": 254
+  },
+  {
+   "id": 6,
+   "audio": "voice5/line6.mp3",
+   "voiceSeconds": 3.408,
+   "voiceFrames": 102,
+   "voiceOffset": -5,
+   "tailFrames": 35,
+   "seconds": 4.4,
+   "start": 28.133,
+   "startFrame": 844,
+   "durationFrames": 132
+  },
+  {
+   "id": 7,
+   "audio": "voice5/line7.mp3",
+   "voiceSeconds": 4.992,
+   "voiceFrames": 150,
+   "voiceOffset": -5,
+   "tailFrames": 22,
+   "seconds": 5.567,
+   "start": 32.533,
+   "startFrame": 976,
+   "durationFrames": 167
+  },
+  {
+   "id": 8,
+   "audio": null,
+   "voiceSeconds": 0.0,
+   "voiceFrames": 0,
+   "voiceOffset": 0,
+   "tailFrames": 88,
+   "seconds": 2.933,
+   "start": 38.1,
+   "startFrame": 1143,
+   "durationFrames": 88
+  },
+  {
+   "id": 9,
+   "audio": "voice5/line8.mp3",
+   "voiceSeconds": 4.296,
+   "voiceFrames": 129,
+   "voiceOffset": -5,
+   "tailFrames": 34,
+   "seconds": 5.267,
+   "start": 41.033,
+   "startFrame": 1231,
+   "durationFrames": 158
+  }
+ ]
+}

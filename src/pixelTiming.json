@@ -1,0 +1,14 @@
+{
+ "l1_start": 9,
+ "l1_end": 90,
+ "l2a_start": 98,
+ "beat": 102,
+ "l2a_end": 206,
+ "l2b_start": 218,
+ "l2b_end": 308,
+ "coin_start": 189,
+ "coin_stop": 216,
+ "total": 343,
+ "totalFrames": 343,
+ "fps": 30
+}

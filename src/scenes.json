@@ -1,0 +1,97 @@
+{
+ "fps": 30,
+ "totalSeconds": 49.34,
+ "scenes": [
+  {
+   "id": 1,
+   "audio": "voice/line1.mp3",
+   "voiceSeconds": 2.88,
+   "pad": 0.35,
+   "seconds": 3.23,
+   "start": 0.0,
+   "startFrame": 0,
+   "durationFrames": 97
+  },
+  {
+   "id": 2,
+   "audio": "voice/line2.mp3",
+   "voiceSeconds": 7.09,
+   "pad": 0.35,
+   "seconds": 7.44,
+   "start": 3.23,
+   "startFrame": 97,
+   "durationFrames": 223
+  },
+  {
+   "id": 3,
+   "audio": "voice/line3.mp3",
+   "voiceSeconds": 4.656,
+   "pad": 0.45,
+   "seconds": 5.106,
+   "start": 10.67,
+   "startFrame": 320,
+   "durationFrames": 153
+  },
+  {
+   "id": 4,
+   "audio": "voice/line4.mp3",
+   "voiceSeconds": 3.84,
+   "pad": 0.35,
+   "seconds": 4.19,
+   "start": 15.776,
+   "startFrame": 473,
+   "durationFrames": 126
+  },
+  {
+   "id": 5,
+   "audio": "voice/line5.mp3",
+   "voiceSeconds": 9.0,
+   "pad": 0.4,
+   "seconds": 9.4,
+   "start": 19.966,
+   "startFrame": 599,
+   "durationFrames": 282
+  },
+  {
+   "id": 6,
+   "audio": "voice/line6.mp3",
+   "voiceSeconds": 5.424,
+   "pad": 0.4,
+   "seconds": 5.824,
+   "start": 29.366,
+   "startFrame": 881,
+   "durationFrames": 175
+  },
+  {
+   "id": 7,
+   "audio": "voice/line7.mp3",
+   "voiceSeconds": 4.44,
+   "pad": 1.31,
+   "seconds": 5.75,
+   "start": 35.19,
+   "startFrame": 1056,
+   "durationFrames": 172
+  },
+  {
+   "id": 8,
+   "audio": null,
+   "voiceSeconds": 0,
+   "pad": 3.4,
+   "seconds": 3.4,
+   "start": 40.94,
+   "startFrame": 1228,
+   "durationFrames": 102
+  },
+  {
+   "id": 9,
+   "audio": "voice/line8.mp3",
+   "voiceSeconds": 3.504,
+   "pad": 1.5,
+   "seconds": 5.004,
+   "start": 44.34,
+   "startFrame": 1330,
+   "durationFrames": 150
+  }
+ ],
+ "totalFrames": 1480
+}

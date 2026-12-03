@@ -1,0 +1,1 @@
+{"dependencies":{"@remotion/cli":"latest","react":"^19.0.0","react-dom":"^19.0.0","remotion":"latest"},"name":"renjian-zhangben-remotion","private":true,"scripts":{"render":"remotion render SunkCost ../sunk-cost-remotion.mp4 --codec=h264","still":"remotion still SunkCost"},"version":"1.0.0"}
